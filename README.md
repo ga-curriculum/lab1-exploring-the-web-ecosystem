@@ -1,4 +1,4 @@
-### Lab 1: Exploring the Web Ecosystem
+# Lab 1: Exploring the Web Ecosystem
 ## Introduction
 
 Every time you load a webpage, your browser performs a sophisticated sequence of operations: sending HTTP requests, downloading resources, parsing HTML/CSS/JS, constructing internal data structures like the DOM, and finally rendering pixels to the screen.
@@ -24,7 +24,7 @@ By the end of this lab, you will be able to:
 - Write a concise technical report documenting insights from your investigation
 
 ## Getting Started
-# Prerequisites
+### Prerequisites
 
 Before beginning this lab, ensure you have:
 
@@ -35,11 +35,11 @@ Before beginning this lab, ensure you have:
 - A text editor or Markdown editor (Notepad, VS Code, Google Docs, etc.)
 
 ## Setup Instructions
-# Step 1 - Choose a Site to Investigate
+### Step 1 - Choose a Site to Investigate
 
 Choose any individual page hosted at https://wikipedia.org
 
-# Step 2 - Open DevTools
+### Step 2 - Open DevTools
 
 Open your browser’s DevTools:
 
@@ -81,7 +81,7 @@ Each section includes tasks, questions, and space for notes you will later use i
 
 - Observe the waterfall of requests
 
-# Tasks
+### Tasks
 
 - Identify the first request made by the browser.
 
@@ -93,7 +93,7 @@ Each section includes tasks, questions, and space for notes you will later use i
 
 - Identify images, scripts, stylesheets, fonts, and API calls.
 
-# Reflection Questions
+### Reflection Questions
 
 - Which resources load first? Why?
 
@@ -107,7 +107,7 @@ Choose two network requests to inspect:
 
 - A CSS or JS file
 
-# Tasks
+### Tasks
 
 For each request, record:
 
@@ -123,7 +123,7 @@ For each request, record:
 
 - Size and time to load
 
-# Reflection Questions
+### Reflection Questions
 
 - What role does each header play?
 
@@ -133,7 +133,7 @@ For each request, record:
 
 Open the Elements / Inspector panel.
 
-# Tasks
+### Tasks
 
 - Hover over elements to see layout boxes (margin, border, padding).
 
@@ -143,14 +143,14 @@ Open the Elements / Inspector panel.
 
 - Edit a CSS rule in DevTools and observe changes immediately.
 
-# Reflection Questions
+### Reflection Questions
 
 - How does the DOM differ from the raw HTML source (found in the previous step)?
 
 - What happens when you disable a key CSS file in the Network panel (right click -> block URL)?
 
 ## Exercise 4 — Use an AI Assistant
-# Tasks
+### Tasks
 
 - Select an HTML element and a network request from the site. Using an AI assistant, ask what is happening in plain english.
 
@@ -162,11 +162,11 @@ Create a 1–2 page report summarizing your investigation.
 
 Your report should include:
 
-# 1. Overview
+### 1. Overview
 
 - A brief introduction stating which site you analyzed and what tools you used.
 
-# 2. Page Load Observations
+### 2. Page Load Observations
 
 - Number of network requests
 
@@ -174,7 +174,7 @@ Your report should include:
 
 - Resource types (HTML, CSS, JS, images, fonts)
 
-# 3. HTTP Analysis
+### 3. HTTP Analysis
 
 - Request/response header examples
 
@@ -182,7 +182,7 @@ Your report should include:
 
 - Interesting findings (redirects, caching behavior, errors)
 
-# 4. Rendering Insights
+### 4. Rendering Insights
 
 - How HTML becomes the DOM
 
@@ -190,13 +190,13 @@ Your report should include:
 
 - Dynamic elements added by JavaScript
 
-# 5. AI-Assisted Learning
+### 5. AI-Assisted Learning
 
 - Summary of answers the AI provided
 
 - Concepts clarified by the assistant
 
-# 6. Conclusion
+### 6. Conclusion
 
 - Your key takeaways from the lab.
 
