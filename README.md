@@ -57,17 +57,17 @@ Elements (or Inspector) – to explore DOM and CSS rendering
 
 This lab contains the following major sections:
 
-Observing page load behavior
+- Observing page load behavior
 
-Investigating HTTP requests
+- Investigating HTTP requests
 
-Understanding HTML rendering
+- Understanding HTML rendering
 
-Using AI assistance
+- Using AI assistance
 
-Writing your technical report
+- Writing your technical report
 
-Each section includes tasks, questions, and space for notes you will later use in your report.
+- Each section includes tasks, questions, and space for notes you will later use in your report.
 
 
 
